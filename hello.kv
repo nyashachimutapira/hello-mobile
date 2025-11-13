@@ -1,0 +1,22 @@
+<HelloScreen>:
+    orientation: "vertical"
+    padding: 20
+    spacing: 20
+
+    Label:
+        text: root.message
+        font_size: "24sp"
+        halign: "center"
+        valign: "middle"
+        size_hint_y: 0.3
+
+    TextInput:
+        id: name_input
+        hint_text: "Enter your name"
+        size_hint_y: 0.2
+        multiline: False
+
+    Button:
+        text: "Say Hello"
+        size_hint_y: 0.2
+        on_release: root.greet_user()
